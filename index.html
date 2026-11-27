@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f1eee7" />
+    <meta name="description" content="A small, personal place made for you." />
+    <title>Untitled — a little place for you</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Opening gate: satu sentuhan untuk memulai pengalaman sekaligus mengizinkan audio -->
+    <div
+      class="intro-gate"
+      id="intro-gate"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="gate-title"
+    >
+      <div class="gate-content">
+        <p class="eyebrow">Sebuah Ruang Kecil, Khusus Untukmu</p>
+        <h1 id="gate-title">KEPADAMU<span>.</span></h1>
+        <p class="gate-copy">
+          Tidak semua hal bisa dijelaskan lewat suara<br />jadi kutuliskan saja
+          di sini.
+        </p>
+        <button class="open-button" id="open-experience" type="button">
+          Open <span aria-hidden="true">↗</span>
+        </button>
+        <p class="gate-note">Volumenya Besarin yaa</p>
+      </div>
+    </div>
+
+    <audio id="background-audio" preload="auto" loop>
+      <source src="assets/audio/backsound.mp3" type="audio/mpeg" />
+      Browser kamu tidak mendukung pemutar audio.
+    </audio>
+
+    <header class="site-header">
+      <a class="brand" href="#home">KEPADAMU<span>.</span></a>
+      <nav aria-label="Navigasi utama">
+        <a href="#poem">poem</a>
+        <a href="#sound">sound</a>
+        <a href="#gallery">fragments</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 01 / OPENING -->
+      <section class="hero section-wrap" id="home">
+        <p class="eyebrow">Tentang Hal-Hal Yang Tertuju Kepadamu</p>
+        <h1>NINDYA<span>.</span></h1>
+        <p class="hero-copy">
+          Ada hal-hal yang lebih mudah dirasakan<br />daripada diucapkan.
+        </p>
+        <a class="text-link" href="#poem"
+          >Baca Perlahan yaa<span aria-hidden="true">↘</span></a
+        >
+        <p class="quiet-note">Sebuah Tempat Untuk Pulang Sejenak</p>
+      </section>
+
+      <!-- 02 / POEM: GANTI TEKS DI DALAM .poem-text -->
+      <section class="content-section" id="poem">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <span>01 / WORDS</span><span>Bandung, 2026</span>
+          </div>
+          <article class="poem-card">
+            <p class="eyebrow poem-kicker">Dariku Untukmu</p>
+            <h2 class="poem-title">Kenapa Bandung?</h2>
+            <div class="poem-text">
+              <p>Katanya, bandung selalu punya cerita</p>
+
+              <p>
+                Tentang dinginnya yang khas<br />Tentang kabut yang menyelimuti
+                pagi<br />Tentang jalanan yang menyimpan ribuan cerita dan
+                kenangan<br />Tentang sudut kota yang seolah tak pernah
+                kehabisan cara untuk membuat siapa saja jatuh cinta.
+              </p>
+
+              <p>
+                Dan mungkin, memang benar adanya.<br />Namun, pernahkah terpikir
+                kenapa banyak orang yang begitu ingin kembali ke bandung?
+              </p>
+
+              <p>
+                Apa yang sebenarnya mereka cari?<br />Apakah karena udara
+                dinginnya?<br />Apakah karena pemandangannya?<br />Atau.....<br />Hanya
+                sekadar kenangan yang tertinggal diantara riuhnya kota?
+              </p>
+
+              <p>Aku pun sempat bertanya tanya</p>
+
+              <p>
+                Kenapa bandung?<br />Kenapa kota ini begitu istimewa di mata
+                banyak orang?<br />Dan kenapa ada begitu banyak cerita seolah
+                selalu menemukan jalannya untuk kembali ke sana?
+              </p>
+
+              <p>Barangkali, setiap orang memiliki jawabannya masing-masing.</p>
+
+              <p>
+                Ada yang datang untuk menikmati keindahannya,<br />Ada yang
+                datang untuk melarikan diri dari penatnya hari,<br />Ada pula
+                yang sengaja kembali, hanya untuk mengulang sesuatu yang
+                membuatnya bahagia.
+              </p>
+
+              <p>
+                Namun, aku mulai mengerti bahwa sebuah tempat tak selalu menjadi
+                indah karena apa yang dimilikinya.
+              </p>
+
+              <p>
+                Terkadang, keindahan itu justru hadir dari seseorang yang
+                kebetulan berada di dalamnya.
+              </p>
+
+              <p>
+                Seseorang yang membuat perjalanan sederhana terasa bermakna,<br />Yang
+                membuat waktu seolah berjalan lebih lambat dari biasanya,<br />Yang
+                bahkan tanpa banyak kata, mampu membuat segala sesuatu menjadi
+                berbeda.
+              </p>
+
+              <p>
+                Dan mungkin itulah yang selama ini luput dari ceritaku Tentang
+                bandung.
+              </p>
+
+              <p>
+                Sebab, aku datang dengan bayangan tentang sebuah kota,<br />Namun,
+                pulang dengan kenangan bersamanya.
+              </p>
+
+              <p>
+                Dan pada akhirnya...<br />Dinginnya bandung yang membuatku
+                membeku,<br />Telah di luluhkan oleh hangatnya dekapanmu.<br />Dan
+                bekunya tanganku,<br />Telah di redam oleh tanganmu.
+              </p>
+
+              <p>
+                Maka, kan ku ceritakan kepada bandung<br />Bahwa sebelum ia ada,
+                ada yang lebih indah darinya.
+              </p>
+
+              <p>Dan itu adalah dia.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 03 / MUSIC -->
+      <section class="content-section" id="sound">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <span>02 / SOUND</span><span>Cie Ini lagunya</span>
+          </div>
+          <div class="music-card">
+            <div class="album-art" aria-hidden="true">♪</div>
+            <div class="music-info">
+              <p class="eyebrow">A SONG FOR THIS MOMENT</p>
+              <h2 id="song-title">Ini Abadi</h2>
+              <p class="artist" id="song-artist">Perunggu</p>
+              <div class="player">
+                <button
+                  class="play-button"
+                  id="play-button"
+                  type="button"
+                  aria-label="Jeda lagu"
+                  aria-pressed="true"
+                >
+                  Ⅱ
+                </button>
+                <div class="track-progress" aria-label="Progres lagu">
+                  <div class="track-progress-fill" id="progress-fill"></div>
+                </div>
+                <span class="time" id="current-time">0:00</span>
+              </div>
+              <p class="music-hint" id="music-hint">
+                The song is playing. Pause whenever you like.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / GALLERY -->
+      <section class="content-section" id="gallery">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <span>03 / FRAGMENTS</span><span>Hehe</span>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item-large">
+              <img
+                src="assets/images/photo-01.jpg"
+                alt="Foto kenangan pertama"
+              />
+              <figcaption>ciee ini kita lagi ngobrolin apa ya?</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/photo-02.jpg" alt="Foto kenangan kedua" />
+              <figcaption>
+                Masih Inget gaa pas kita disini?Pas kaki kamuu atit terusss
+                duduk dulu?
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="assets/images/photo-03.jpg"
+                alt="Foto kenangan ketiga"
+              />
+              <figcaption>
+                Cie ini pas malem malem kita di rooftop kemarin tauu
+              </figcaption>
+            </figure>
+            <!-- FOTO KEEMPAT OPSIONAL -->
+            <figure class="gallery-item gallery-item-fourth">
+              <img
+                src="assets/images/photo-04.jpg"
+                alt="Foto kenangan keempat"
+              />
+              <figcaption>Heheeee Pohon ini lagi...</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / CLOSING -->
+      <section class="closing section-wrap">
+        <p class="eyebrow">Nahhh gituu ajaaaa</p>
+        <p class="closing-line">
+          Aku mau Bilang Sesuatu<br />Timaaciii cayangku.
+        </p>
+        <p class="closing-signature">Mwah Mwah Mwah</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Buat kamu</span><span>untukmu — <span id="year"></span></span>
+    </footer>
+  </body>
+</html>
